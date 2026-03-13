@@ -1,0 +1,13 @@
+{
+  "name": "simpanel",
+  "version": "1.0.0",
+  "description": "Validate marketing content against synthetic customer panels before spending ad budget. Builds panels, scores conversion likelihood, and compares variants — all before you spend a dollar.",
+  "author": {
+    "name": "Measurebit",
+    "url": "https://measurebit.com"
+  },
+  "homepage": "https://simpanel.measurebit.com",
+  "repository": "https://github.com/MeasureBit/simpanel-fastmcp",
+  "license": "MIT",
+  "keywords": ["marketing", "conversion", "panels", "synthetic", "validation", "ads", "copy"]
+}
